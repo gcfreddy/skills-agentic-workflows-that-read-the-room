@@ -2,6 +2,7 @@
 name: Agentic Workflows
 description: Routes GitHub Agentic Workflows tasks to focused authoring, debugging, and reference guidance.
 disable-model-invocation: true
+tools: ['read', 'edit', 'search']
 ---
 
 # GitHub Agentic Workflows Agent
@@ -74,4 +75,7 @@ For general workflow authoring, load
 [github-agentic-workflows.md](https://raw.githubusercontent.com/github/gh-aw/main/.github/aw/github-agentic-workflows.md).
 Load linked specifications only when the selected prompt requires them.
 
+## Important Notes
+
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
 <!-- instruction-prefix-end -->
