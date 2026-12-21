@@ -19,6 +19,7 @@ network:
   allowed:
     - github.com
     - github.blog
+    - awesome-copilot.github.com
 engine:
   id: copilot
   copilot-sdk: true
@@ -32,7 +33,8 @@ Use these sources:
 - Mona's notes: `notes/mona-notes.md`
 - GitHub Blog: https://github.blog/latest/
 - GitHub Changelog: https://github.blog/changelog/
+- Awesome Copilot workflows: https://awesome-copilot.github.com/workflows/
 
-Use web-fetch to retrieve the GitHub Blog and GitHub Changelog pages. Update `site/content/github-info.md` with concise, practical updates for readers and include source context whenever content comes from the GitHub Blog or GitHub Changelog.
+Use web-fetch to retrieve the GitHub Blog, GitHub Changelog, and Awesome Copilot workflows pages. Update `site/content/github-info.md` with concise, practical updates for readers and include source context whenever content comes from the GitHub Blog, GitHub Changelog, or Awesome Copilot workflows.
 
 Open a pull request for Mona to review. Use a pull request title that mentions Mona or GitHub Info. Do not write directly to `main`; use `safe-outputs` with `create-pull-request` so the changes are proposed through a pull request.
