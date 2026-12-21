@@ -20,10 +20,10 @@ network:
     - github.com
     - github.blog
     - awesome-copilot.github.com
+model-routing: false
 engine:
   id: copilot
   copilot-sdk: true
-  model-routing: false
   model: gpt-4.1
 ---
 
