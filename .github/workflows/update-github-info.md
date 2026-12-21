@@ -13,6 +13,8 @@ safe-outputs:
 tools:
   edit:
   web-fetch:
+  github:
+    toolsets: [repos]
 network:
   allowed:
     - github.com
