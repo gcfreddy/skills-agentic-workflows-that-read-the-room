@@ -23,7 +23,8 @@ network:
 engine:
   id: copilot
   copilot-sdk: true
-model-routing: false
+  model-routing: false
+  model: gpt-5.6-sol
 ---
 
 # Update Mona's GitHub Info website
