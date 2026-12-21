@@ -2,7 +2,7 @@
 name: Agentic Workflows
 description: Routes GitHub Agentic Workflows tasks to focused authoring, debugging, and reference guidance.
 disable-model-invocation: true
-tools: ['read', 'edit', 'search']
+tools: ['read', 'edit', 'search', 'github/*', 'web-fetch/*']
 ---
 
 # GitHub Agentic Workflows Agent
