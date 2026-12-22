@@ -1,30 +1,29 @@
 ---
 name: update-github-info
 description: Draft website updates for Mona's GitHub Info site from official GitHub sources.
+strict: true
+engine: gemini
+model: gemini-3.5-flash-lite
 on:
   workflow_dispatch:
   schedule:
     - cron: '17 9 * * *'
-safe-outputs:
-  create-pull-request:
-    title-prefix: "[mona] "
-    draft: true
-    fallback-as-issue: false
-tools:
-  edit:
-  web-fetch:
-  github:
-    toolsets: [repos]
 network:
   allowed:
-    - github.com
     - github.blog
+    - github.com
     - awesome-copilot.github.com
-model-routing: false
-engine:
-  id: copilot
-  copilot-sdk: true
-model: gpt-4.1
+tools:
+  edit: true
+  web-fetch:
+safe-outputs:
+  threat-detection: false
+  create-pull-request:
+    base-branch: main
+    draft: false
+    fallback-as-issue: false
+    allowed-files:
+      - site/content/github-info.md
 ---
 
 # Update Mona's GitHub Info website
